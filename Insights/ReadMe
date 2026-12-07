@@ -1,1 +1,10 @@
-
+Insights
+Question:- Who grows chilli, and who grows it well?
+Andhra Pradesh ranks #1 in production and is also at the top in cultivated area; its yield is consistently solid, not just a result of scale.
+Ranking by area, production and yield gives three different pictures. A state can lead in scale and still not lead in efficiency.
+Telangana edges ahead of Andhra Pradesh in average yield (about 0.48 t/ha), despite lower area and production.
+Smaller states such as Uttarakhand and Maharashtra show good yield relative to their size.
+Manipur is an outlier (about 12.7 t/ha from a tiny area), so it was flagged as a small-base distortion rather than a true efficiency leader.
+Models agree:-
+Linear Regression (R² = 0.08) and Random Forest (R² = 0.05) both explain very little of yield from Area + Rainfall. 
+Random Forest feature importance: Area 74%, Rainfall 26%. Since a non-linear model did not beat the linear one, there is no hidden strong rainfall effect at the national level either.
